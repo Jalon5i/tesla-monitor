@@ -1,0 +1,35 @@
+[
+  {
+    "name": "Model Y RWD - France Neuf",
+    "model": "my",
+    "trim": "RWD",
+    "country": "FR",
+    "condition": "new",
+    "max_price": null,
+    "last_count": 0,
+    "last_min_price": null,
+    "active": true
+  },
+  {
+    "name": "Model Y Long Range AWD - France Neuf",
+    "model": "my",
+    "trim": "LRAWD",
+    "country": "FR",
+    "condition": "new",
+    "max_price": null,
+    "last_count": 0,
+    "last_min_price": null,
+    "active": true
+  },
+  {
+    "name": "Model Y Performance - France Neuf",
+    "model": "my",
+    "trim": "PWAWD",
+    "country": "FR",
+    "condition": "new",
+    "max_price": null,
+    "last_count": 0,
+    "last_min_price": null,
+    "active": true
+  }
+]
